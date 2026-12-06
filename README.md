@@ -22,5 +22,5 @@
 
 <!-- LAST-UPDATE:START -->
 ### 🔄 Última atualização automática
-_Última atualização: 2026-12-05 11:41:49 UTC_
+_Última atualização: 2026-12-06 11:38:56 UTC_
 <!-- LAST-UPDATE:END -->
